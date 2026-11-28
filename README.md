@@ -1,6 +1,6 @@
 # SpaceSync
 
-**SpaceSync** is a Persian, RTL web application for discovering and managing shared spaces such as study halls and sports facilities. It helps users check live capacity before travelling, view seat availability, and access booking and QR-based attendance workflows. Facility managers can monitor occupancy and queue information from a dashboard.
+**SpaceSync** is a Persian web application for discovering and managing shared spaces such as study halls and sports facilities. It helps users check live capacity before travelling, view seat availability, and access booking and QR-based attendance workflows. Facility managers can monitor occupancy and queue information from a dashboard.
 
 > **Project status:** The current repository contains the Next.js frontend prototype. API functions are prepared for integration, but the application currently runs with mock data by default; a production backend is not included in this repository.
 
